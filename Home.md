@@ -16,7 +16,7 @@ transported people, flight duration, flight cost.
 ## [Additional specification](https://github.com/rexxmagtar/GayProject/wiki/Additional-specification)
 ## [DataBase scheme](https://github.com/rexxmagtar/GayProject/wiki/DataBase-scheme)
 ## [File diagram](https://github.com/rexxmagtar/GayProject/wiki/File-diagram)
-## [Functional requirements](https:/github.com/rexxmagtar/GayProject/wiki/Functional-requirements)
+## [Functional requirements](https://github.com/rexxmagtar/GayProject/wiki/Functional-requirements)
 ## [Presentation](https://github.com/rexxmagtar/GayProject/wiki/Presentation)
 
 
