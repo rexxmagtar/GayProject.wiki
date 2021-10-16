@@ -1,38 +1,64 @@
-Give the following information:
-- for each helicopter - the total number of hours that they flew after
-capital repairs, and flight time resource
-- for each helicopter - a list of completed flights indicating the total weight
-transported goods and the number of people for the specified period
-- for all helicopters performing special flights - the total number of flights, the total
-mass of transported goods, total amount of money earned
-- for all helicopters performing regular flights - the total number of flights,
-total mass of goods transported, total amount of money earned
-- for a helicopter that has completed the maximum number of flights, - all information about
-his crew and the amount of money earned
-- for the crew that has earned the maximum amount of money - all information about
-flights performed by him
-- by crew (or crew member), - all information about flights performed by him.
+Основной функционал приложения:
+	Основной сценарий: 
+1.	Пользователь открывает приложение
+2.	Выбирает в главном меню необходимый функционал
+3.	Переходит на страницу с выбранным функционалом
+4.	Получает или редактирует необходимую информацию
+5.	Получает дополнительную информацию в зависимости от выбранного функционала.
+6.	Закрывает приложение
+	Альтернативный сценарий: 
+1.	Пользователь открывает приложение
+2.	Выбирает в главном меню функционал “настройки”
+3.	Переходит на страницу с настройками
+4.	Редактирует настройки
+5.	Закрывает приложение
+	Исключение: 
+1.	Пользователь открывает приложение
+2.	Выбирает в главном меню необходимый функционал требующий интернет соединения
+3.	Соединение с сервером проваливается
+4.	Пользователь получает информационное окно с просьбой повторить попытку соединения позже
+5.	Пользователь снова видит главное меню
+6.	Закрывает приложение или продолжает пытаться  соединиться
 
-![Use-case diagram](https://github.com/VMTeamBSU/Lab5TPNo-money/blob/master/Diagrams/Use-case.png)
 
-## Scenarios
-1. User runs app for the first time
- - 1.1 User registers new Admin profile
- - 1.2 Now user logs in in using his login and password
- - 1.3 Main menu appears
+Работа с календарём:
+	Основной сценарий: 
+1.	Пользователь открывает календарь
+2.	Наблюдает информацию по всем датам
+3.	Выбирает необходимую дату
+4.	Получает или редактирует необходимую информацию
+5.	Закрывает приложение
+	Альтернативный сценарий: 
+Его нет. :(
+	Исключение: 
+1.	Пользователь открывает календарь
+2.	Наблюдает информацию по всем датам
+3.	Выбирает необходимую дату
+4.	Редактирует необходимую информацию
+5.	Вводит недопустимую информацию при редактировании записи
+6.	Всплывает окошко, уведомляющее о неправильном вводе и предлагающее повторить ввод
+7.	Пользователь повторяет ввод данных
+8.	Закрывает приложение
 
-2. User runs already configurated app
- - 2.1 User logins using his name or password
- - 2.2 Main menu appears
+Работа с чат ботом:
+	Основной сценарий: 
+1.	Пользователь открывает чат-бота
+2.	Делает запрос на получения рекомендаций
+3.	Выбирает необходимую рекомендацию
+4.	Получает необходимую информацию
+5.	Закрывает приложение
+	Альтернативный сценарий: 
+1.	Пользователь открывает чат-бота
+2.	Делает запрос на получения информации по новым тягам
+3.	Выбирает необходимую тягу
+4.	Получает необходимую информацию
+5.	Переходит по ссылке на сайт поставщика для получения дополнительной информации
+6.	Закрывает приложение
+	Исключение: 
+1.	Пользователь открывает чат-бота
+2.	Делает невалидный запрос
+3.	Получает сообщение об ошибке
+4.	Повторяет ввод запроса
+5.	Закрывает приложение
 
-3. User Gets requested info
- - 3.1 User chooses option in main menu
- - 3.2 If User has admin permissions 
-   - 3.2.1 User can specify the request
- - 3.3 User gets requested info , displayed in console
 
-4. Admin wants to register new user/helicopter/flight
- - 4.1 Admin chooses option "registration"
- - 4.2 Admin chooses the registration type (user,helicopter,flight)
- - 4.3 Admin inserts requested data 
- - 4.4 The registration result is displayed in console
