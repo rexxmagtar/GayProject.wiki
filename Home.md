@@ -1,16 +1,7 @@
 # Short description
-A cargo helicopter squad delivers goods and people in the highland
-area. Each helicopter is serviced by a crew of three pilots, constantly
-assigned to him. Pilots receive 5% of the cost of a regular flight and 10% of
-special flight cost.
-The squad commander owns the information:
-about helicopters: helicopter number, make, date of manufacture, load capacity, date
-last overhaul, flight resource time until the next overhaul
-repair;
-about crew members: personnel number, surname, position, length of service, address, year of birth, number
-a helicopter;
-on completed flights: date, helicopter number, flight code, cargo weight, quantity
-transported people, flight duration, flight cost.
+Приложение, помогающее контролировать и отслеживать потребление легального каннабиса с целью сделать его максимально приятным и безопасным.
+Предполагает возможность масштабирования и добавления фич, чтобы удовлетворить как можно больше потребностей клиента. Не предполагает под собой маркетплейс. Предполагает услуги СМИ.
+
 
 
 ## [Additional specification](https://github.com/rexxmagtar/GayProject/wiki/Additional-specification)
