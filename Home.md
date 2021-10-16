@@ -13,10 +13,10 @@ on completed flights: date, helicopter number, flight code, cargo weight, quanti
 transported people, flight duration, flight cost.
 
 
-## [Additional specification](https://github.com/VMTeamBSU/Lab5TPNo-money/wiki/Additional-specification)
-## [DataBase scheme](https://github.com/VMTeamBSU/Lab5TPNo-money/wiki/DataBase-scheme)
-## [File diagram](https://github.com/VMTeamBSU/Lab5TPNo-money/wiki/File-diagram)
-## [Functional requirements](https://github.com/VMTeamBSU/Lab5TPNo-money/wiki/Functional-requirements)
-## [Presentation](https://github.com/VMTeamBSU/Lab5TPNo-money/wiki/Presentation)
+## [Additional specification](https://github.com/rexxmagtar/GayProject/wiki/Additional-specification)
+## [DataBase scheme](https://github.com/rexxmagtar/GayProject/wiki/DataBase-scheme)
+## [File diagram](https://github.com/rexxmagtar/GayProject/wiki/File-diagram)
+## [Functional requirements](https:/github.com/rexxmagtar/GayProject/wiki/Functional-requirements)
+## [Presentation](https://github.com/rexxmagtar/GayProject/wiki/Presentation)
 
 
